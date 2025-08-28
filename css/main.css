@@ -1,0 +1,21 @@
+* {
+	outline: 1px red;
+}
+body {
+	font-family: Georgia, "Times New Roman", Times, serif;
+	max-width: 91%;
+	min-height: 100dvh;
+}
+
+header {
+	background-color: rgb(25, 0, 28);
+	min-width: calc(228.5dvh - 100px);
+	color: white;
+	padding: 1em 3em;
+}
+
+header h1 {
+	color: rgb(255, 255, 255);
+	display: flex;
+	justify-content: center;
+}
